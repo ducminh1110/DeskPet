@@ -18,5 +18,10 @@ Here are some of the drawings I made on the first day of this project!
 
 ![Mochi initial sketches](https://github.com/ducminh1110/DeskPet/blob/main/mochi_sketches_strip.png)
 
+## Update!!!
+
+update!!! sprite motion tested in pygame with exe, check the release!
+
+Demo video (Mochi running in pygame, launched from VS Code): [demo1.mp4](https://github.com/ducminh1110/DeskPet/blob/main/demo1.mp4)
 
 More updates coming soon! 🐾
