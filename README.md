@@ -1,6 +1,6 @@
 # DeskPet 
 
-![Mochi running in pygame](https://github.com/ducminh1110/DeskPet/raw/main/demo1.gif)
+![Mochi running in pygame](https://github.com/ducminh1110/DeskPet/raw/main/demo1.gif?v=2)
 
 Full video: [demo1.mp4](https://github.com/ducminh1110/DeskPet/blob/main/demo1.mp4)
 
@@ -16,11 +16,11 @@ This project is still a work in progress. I'm currently working on drawing Mochi
 
 Here is the latest sprite asset of Mochi (45 frames so far)!
 
-![Mochi sprite sheet preview](https://github.com/ducminh1110/DeskPet/blob/main/mochi_sheet_preview_x4.png)
+![Mochi sprite sheet preview](https://github.com/ducminh1110/DeskPet/raw/main/mochi_sheet_preview_x4.png?v=45frames)
 
-![Mochi sprite sheet strip](https://github.com/ducminh1110/DeskPet/blob/main/mochi_sheet_strip.png)
+![Mochi sprite sheet strip](https://github.com/ducminh1110/DeskPet/raw/main/mochi_sheet_strip.png?v=45frames)
 
-![Mochi initial sketches](https://github.com/ducminh1110/DeskPet/blob/main/mochi_sketches_strip.png)
+![Mochi initial sketches](https://github.com/ducminh1110/DeskPet/raw/main/mochi_sketches_strip.png?v=45frames)
 
 ## Update!!!
 
