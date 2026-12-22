@@ -11,6 +11,27 @@ I want to make a little cat on my desktop. It won't just sit there but playing w
 The cat's name is Mochi
 
 This project is still a work in progress. I'm currently working on drawing Mochi's sprites and animations.
+# How to install
+
+Firstly you should have Python. Version 3.9 and above is recommended. Next you should install pygame:
+
+```bash
+pip install pygame
+```
+
+or
+
+```bash
+python -m pip install pygame
+```
+
+After that, simply execute `deskpet-pygame.py`:
+
+```bash
+python deskpet-pygame.py
+```
+
+That's it. Very simple =))
 
 ## UPDATE: Latest sprite asset
 
@@ -26,4 +47,4 @@ Here is the latest sprite asset of Mochi (45 frames so far)!
 
 update!!! sprite motion tested in pygame with exe, check the release!
 
-More updates coming soon! 🐾
+More updates coming soon!
